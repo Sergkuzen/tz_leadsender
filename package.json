@@ -1,0 +1,19 @@
+{
+  "name": "tz-leadsender",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.0-rc14",
+    "https-proxy-agent": "9.1.0",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "0.12.0"
+  }
+}
